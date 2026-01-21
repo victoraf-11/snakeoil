@@ -20,6 +20,17 @@
           "watchDepsName": "watch-deps"
         }
       }
+    },
+    {
+      "plugin": "@geekvetica/nx-astro",
+      "options": {
+        "devTargetName": "dev",
+        "buildTargetName": "build",
+        "previewTargetName": "preview",
+        "checkTargetName": "check",
+        "testTargetName": "test",
+        "syncTargetName": "sync"
+      }
     }
   ]
 }
